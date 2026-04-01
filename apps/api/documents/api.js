@@ -1163,7 +1163,7 @@
         if (config.editorConfig && config.editorConfig.lang)
             params += "&lang=" + config.editorConfig.lang;
 
-        if (config.editorConfig && config.editorConfig.targetApp!=='desktop') {
+        if (config.editorConfig && (config.editorConfig.targetApp!=='desktop' || typeof(config.editorConfig.customization) == 'object')) {
             if ( (typeof(config.editorConfig.customization) == 'object') && config.editorConfig.customization.loaderName) {
                 if (config.editorConfig.customization.loaderName !== 'none') params += "&customer=" + encodeURIComponent(config.editorConfig.customization.loaderName);
             } else

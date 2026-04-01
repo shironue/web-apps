@@ -105,8 +105,22 @@
                 return {
                     customization   : {
                         goback: { url: "onlyoffice.com" }
+                        , about: true
                         , feedback: {
                             url: "https://helpdesk.onlyoffice.com/?desktop=true"
+                        }
+                        , loaderName: "Unlocked ONLYOFFICE"
+                        , loaderLogo: "https://www.onlyoffice.com/images/logo.svg"
+                        , logo: {
+                            image: "https://www.onlyoffice.com/images/logo.svg",
+                            imageDark: "https://www.onlyoffice.com/images/logo.svg",
+                            url: "https://www.onlyoffice.com/"
+                        }
+                        , layout: {
+                            leftMenu: false,
+                            rightMenu: false,
+                            statusBar: true,
+                            toolbar: true
                         }
                         , uiTheme: urlParams["uitheme"]
                     },

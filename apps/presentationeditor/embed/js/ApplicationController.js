@@ -537,8 +537,8 @@ PE.ApplicationController = new(function(){
 
     function onEditorPermissions(params) {
         var licType = params.asc_getLicenseType();
-        if (Asc.c_oLicenseResult.Expired === licType || Asc.c_oLicenseResult.Error === licType || Asc.c_oLicenseResult.ExpiredTrial === licType ||
-            Asc.c_oLicenseResult.NotBefore === licType || Asc.c_oLicenseResult.ExpiredLimited === licType) {
+        if (false && (Asc.c_oLicenseResult.Expired === licType || Asc.c_oLicenseResult.Error === licType || Asc.c_oLicenseResult.ExpiredTrial === licType ||
+            Asc.c_oLicenseResult.NotBefore === licType || Asc.c_oLicenseResult.ExpiredLimited === licType)) {
                 common.controller.modals.showWarning({
                     title: Asc.c_oLicenseResult.NotBefore === licType ? me.titleLicenseNotActive : me.titleLicenseExp,
                     message: Asc.c_oLicenseResult.NotBefore === licType ? me.warnLicenseBefore : me.warnLicenseExp,
@@ -550,7 +550,7 @@ PE.ApplicationController = new(function(){
             return;
         }
 
-        appOptions.canBranding  = params.asc_getCustomization();
+        appOptions.canBranding  = true;
         appOptions.canBranding && setBranding(config.customization);
 
         var $parent = labelDocName.parent();
